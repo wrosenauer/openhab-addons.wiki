@@ -59,6 +59,7 @@ Some verified vehicle types:
 | Audi | A6 | 2020 | Diesel | DE/DE | yes | n/a | no | no | no | no | no | no |	no | Various services not available even with active license |
 | Audi | Q3 | 2020 | Gas | DE/DE |
 | Audi | Q5 | 2020 | Diesel | DE/DE | ? | n/a | ? | n/a | ? | ? | ? | n/a | n/a |
+| Cupra | Leon | 2023 | PHEV | DE/DE | ? | - | n/a | n/a | ? | ? | ? | n/a | n/a |
 | Skoda | Superb | 2020 | Hybrid | DE/CH |
 | VW | Arteon | 2021 | | DE |
 | VW | eGolf | 2020 | BEV | DE/DE | yes | yes | n/a | n/a | yes* | | | | | *Flash only, no honk |
