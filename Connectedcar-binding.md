@@ -53,7 +53,9 @@ Note that the VW ID. uses a different account thing than other Volkswagen and sa
 | wcbox | VW Wallbox with WeCharge service |
 
 Some verified vehicle types:
-Brand 	Model 	Year 	Type 	Market 	Doorlock 	Clima 	Preheat 	Ventilation 	WinH 	HF 	Trips 	GeoA 	SpeedA 	Notes
+
+| Brand | Model | Year | Type | Market | Doorlock | Clima | Preheat | Ventilation | WinH | HF |	Trips |	GeoA | SpeedA |	Notes |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 
 Audi 	A6 	2020 	Diesel 	DE/DE 	yes 	n/a 	no 	no 	no 	no 	no 	no 	no 	Various services not available even with active license
 Audi 	Q3 Sportback 	2020 	Gas 	DE/DE 										
 Skoda 	Superb 	2020 	Hybrid 	DE/CH 										
