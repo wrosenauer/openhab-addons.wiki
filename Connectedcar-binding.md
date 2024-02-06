@@ -44,12 +44,13 @@ available, but not supported/doesn’t work; n/a=feature not available</p>
 
 
 Note that the VW ID. uses a different account thing than other Volkswagen and same for the Skoda Enyaq compared to other Skoda models.
-Thing 	Description
-cnvehicle 	CarNet Thing (Audi, VW, Skoda, SEAT
-idvehicle 	VW ID. vehicle, e.g. ID.3/ID.4
-sevehicle 	Skoda Enyaq vehicle
-fordvehicle 	Ford vehicle
-wcbox 	VW Wallbox with WeCharge service
+| Thing | Description |
+| ----- | ----------- |
+| cnvehicle | CarNet Thing (Audi, VW, Skoda, SEAT) |
+| idvehicle | VW ID. vehicle, e.g. ID.3/ID.4 |
+| sevehicle | Skoda Enyaq vehicle |
+| fordvehicle |	Ford vehicle |
+| wcbox | VW Wallbox with WeCharge service |
 
 Some verified vehicle types:
 Brand 	Model 	Year 	Type 	Market 	Doorlock 	Clima 	Preheat 	Ventilation 	WinH 	HF 	Trips 	GeoA 	SpeedA 	Notes
