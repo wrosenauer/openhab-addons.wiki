@@ -59,14 +59,14 @@ Some verified vehicle types:
 | Audi | A6 | 2020 | Diesel | DE/DE | yes | n/a | no | no | no | no | no | no |	no | Various services not available even with active license |
 | Audi | Q3 | 2020 | Gas | DE/DE |
 | Skoda | Superb | 2020 | Hybrid | DE/CH |
-| VW | Arteon | 2021 | | DE | 										
-| VW | eGolf | 2020 | BEV | DE/DE | yes | yes | n/a | n/a | yes* | | | | *Flash only, no honk | 
-Volkswagen 	eUp 		Electrical 	DE/DE 										
-Volkswagen 	Passat GTE 	2016 	Hybrid 	DE/NL 			n/a 	n/a 		n/a 				
-Volkswagen 	Passat Va 	2016 	Diesel 	DE/NL 	yes 	n/a 	n/a 							
-Volkswagen 	Tiguan 	2021 	Diesel 	DE/DE 	yes 	n/a 	yes 							
-Volkswagen 	Tiguan 	2020 	Gas 	DE/SE 	yes 	n/a 	yes 	yes 	n/a 	yes 	yes 			
-Volkswagen 	T-Roc Cabrio 	2020 		DE/ 										
+| VW | Arteon | 2021 | | DE |
+| VW | eGolf | 2020 | BEV | DE/DE | yes | yes | n/a | n/a | yes* | | | | | *Flash only, no honk |
+| VW | eUp | | BEV | DE/DE |
+| VW | Passat GTE | 2016 | Hybrid | DE/NL | n/a | n/a | n/a |
+| VW | Passat |	2016 | Diesel | DE/NL |	yes | n/a | n/a |
+| VW | Tiguan |	2021 | Diesel |	DE/DE |	yes | n/a | yes |
+| VW | Tiguan |	2020 | Gas | DE/SE | yes | n/a | yes | yes | n/a | yes | yes |
+| VW | T-Roc Cabrio | 2020 | DE |
 
 WinH = Window Heat, HF=Honk and Flash; GeoA = Geo Alerts|SpedA = Speed Alerts
 blank=unknown/untested, yes=feature available and verified, no=feature available, but not supported/doesn’t work; n/a=feature not available
