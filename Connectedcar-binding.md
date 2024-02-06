@@ -41,40 +41,7 @@ wecharge | VW ID.Charger Account (bridge) | https://web-home-mobile.apps.emea.vw
 </div><p>WinH = Window Heat, HF=Honk and Flash; GeoA = Geo Alerts|SpedA = Speed Alerts<br>
 blank=unknown/untested, yes=feature available and verified, no=feature 
 available, but not supported/doesn’t work; n/a=feature not available</p>
-<hr>openHAB Connected Car Binding for Audi, VW, Skoda and SEAT
 
-This binding integrates various connected car services into openHAB and supports different brands. The binding provides a bunch of status data (like milage, maintenance data, error indicators etc.), geo data for car position as well as some control functions. Depending on brand and car model available information and actions differ.
-
-119629166-0c4b1980-be0e-11eb-83dc-14660c0f3448
-119629166-0c4b1980-be0e-11eb-83dc-14660c0f3448669×673 80.5 KB
-
-The binding has specific support per brand, this gets implemented step-by-step. Current Status::
-
-    Audi - myAudi service is supported for EU, not for US (I’m open to do this, but needs a tester)
-    Volkswagen: implemented & verified (CarNet)
-    Sokda - Skoda Connect implemented & verified (CarNet)
-    Skoda Enyaq: implemented & verified (Skoda Native API)
-    Seat: Implemented, but untested (so far no tester)
-    VW ID: implemented & verified (WeConnect ID.)
-    Ford: implemented & verified
-    ID.Charger Connect & Pro: implemented & verified
-    Mercedes: under development
-
-What’s next? (looking for contributors/testers)
-
-    Fiat: discussable
-    Elli Wallbox
-    Sloda Powerpass: looking for testers
-
-Thing 	Description 	Portal 	API
-myaudi 	myAudi Account thing (bridge) 	[https://myaudi.de 151](https://myaudi.de/) 	CarNet
-volkswagen 	myVolkswagen Account (bridge) 	[https://myvolkswagen.de 128](https://myvolkswagen.de/) 	CarNet
-skoda 	Skoda Connect Account (bridge) 	[https://www.skoda-connect.com 84](https://www.skoda-connect.com/) 	CarNet
-seat 	myVolkswagen Account (bridge) 	[myVolkswagen │Anmelden & Volkswagen ID │ Volkswagen Deutschland 44](https://www.volkswagen.de/de/besitzer-und-nutzer/myvolkswagen.html) 	CarNet
-vwid 	VW ID. Account (bridge) 	[https://myvolkswagen.de 128](https://myvolkswagen.de/) 	WeConnect.ID
-skoda-e 	Skoda Enyaq Account (bridge) 	[https://www.skoda-connect.com 84](https://www.skoda-connect.com/) 	Skoda Native + CarNet
-ford 	FordPass Account (bridge) 	[https://fordpass.com 49](https://fordpass.com/) 	FordPass
-wecharge 	VW ID.Charger Account (bridge) 	[https://web-home-mobile.apps.emea.vwapps.io/ 35](https://web-home-mobile.apps.emea.vwapps.io/) 	WeCharge
 
 Note that the VW ID. uses a different account thing than other Volkswagen and same for the Skoda Enyaq compared to other Skoda models.
 Thing 	Description
