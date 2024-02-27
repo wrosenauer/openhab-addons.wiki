@@ -28,14 +28,14 @@ and car model available information and actions differ.</p>
 
 Thing | Description | Portal | API
 -- | -- | -- | --
-myaudi | myAudi Account thing (bridge) | https://myaudi.de | CarNet
-volkswagen | myVolkswagen Account  (bridge) | https://myvolkswagen.de | CarNet
-skoda | Skoda Connect Account (bridge) | https://www.skoda-connect.com | CarNet
-seat | myVolkswagen Account (bridge) | myVolkswagen │Anmelden & Volkswagen ID │ Volkswagen Deutschland | CarNet
-vwid | VW ID. Account (bridge) | https://myvolkswagen.de | WeConnect.ID
-skoda-e | Skoda Enyaq Account (bridge) | https://www.skoda-connect.com | Skoda Native + CarNet
-ford | FordPass Account (bridge) | https://fordpass.com | FordPass
-wecharge | VW ID.Charger Account (bridge) | https://web-home-mobile.apps.emea.vwapps.io/ | WeCharge
+myaudi | myAudi Account | https://myaudi.de | CarNet
+volkswagen | myVolkswagen Account | https://myvolkswagen.de | CarNet
+skoda | Skoda Connect Account | https://www.skoda-connect.com | CarNet
+seat | SEAT Connect Account | |  CarNet
+vwid | VW ID. Account | https://myvolkswagen.de | WeConnect.ID
+skoda-e | Skoda Enyaq Account | https://www.skoda-connect.com | Skoda Native + CarNet
+ford | FordPass Account | https://fordpass.com | FordPass
+wecharge | VW ID.Charger Account | https://web-home-mobile.apps.emea.vwapps.io/ | WeCharge
 
 
 </div><p>WinH = Window Heat, HF=Honk and Flash; GeoA = Geo Alerts|SpedA = Speed Alerts<br>
