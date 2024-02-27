@@ -54,20 +54,20 @@ Note that the VW ID. uses a different account thing than other Volkswagen and sa
 
 Some verified vehicle types:
 
-| Brand | Model | Year | Type | Market | Doorlock | Clima | Preheat | Ventilation | WinH | HF |	Trips |	GeoA | SpeedA |	Notes |
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 
-| Audi | A6 | 2020 | Diesel | DE/DE | yes | n/a | no | no | no | no | no | no |	no | Various services not available even with active license |
+| Brand | Model | Year | Type | Market | Vehicle type | Doorlock | Clima | Preheat | Ventilation | WinH | HF |	Trips |	GeoA | SpeedA |	Notes |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 
+| Audi | A6 | 2020 | Diesel | DE/DE | |yes | n/a | no | no | no | no | no | no |	no | Various services not available even with active license |
 | Audi | Q3 | 2020 | Gas | DE/DE |
-| Audi | Q5 | 2020 | Diesel | DE/DE | ? | n/a | ? | n/a | ? | ? | ? | n/a | n/a |
-| Cupra | Leon | 2023 | PHEV | DE/DE | ? | - | n/a | n/a | ? | ? | ? | n/a | n/a |
+| Audi | Q5 | 2020 | Diesel | DE/DE | cnvehicle | ? | n/a | ? | n/a | ? | ? | ? | n/a | n/a |
+| Cupra | Leon | 2023 | PHEV | DE/DE | cnvehicle | ? | - | n/a | n/a | ? | ? | ? | n/a | n/a |
 | Skoda | Superb | 2020 | Hybrid | DE/CH |
 | VW | Arteon | 2021 | | DE |
-| VW | eGolf | 2020 | BEV | DE/DE | yes | yes | n/a | n/a | yes* | | | | | *Flash only, no honk |
+| VW | eGolf | 2020 | BEV | DE/DE | | yes | yes | n/a | n/a | yes* | | | | | *Flash only, no honk |
 | VW | eUp | | BEV | DE/DE |
-| VW | Passat GTE | 2016 | Hybrid | DE/NL | n/a | n/a | n/a |
-| VW | Passat |	2016 | Diesel | DE/NL |	yes | n/a | n/a |
-| VW | Tiguan |	2021 | Diesel |	DE/DE |	yes | n/a | yes |
-| VW | Tiguan |	2020 | Gas | DE/SE | yes | n/a | yes | yes | n/a | yes | yes |
+| VW | Passat GTE | 2016 | Hybrid | DE/NL | | n/a | n/a | n/a |
+| VW | Passat |	2016 | Diesel | DE/NL |	| yes | n/a | n/a |
+| VW | Tiguan |	2021 | Diesel |	DE/DE |	| yes | n/a | yes |
+| VW | Tiguan |	2020 | Gas | DE/SE | | yes | n/a | yes | yes | n/a | yes | yes |
 | VW | T-Roc Cabrio | 2020 | DE |
 
 WinH = Window Heat, HF=Honk and Flash; GeoA = Geo Alerts|SpedA = Speed Alerts
